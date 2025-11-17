@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مقارنة بين HTML و XHTML</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>مقارنة بين HTML و XHTML</h1>
+            <p class="subtitle">إعداد: [اسم الطالب]</p>
+        </header>
+        
+        <section class="intro">
+            <p>تعتبر HTML و XHTML لغتي ترميز أساسيتين في تطوير الويب. في هذه الصفحة، سنستعرض الفروقات الأساسية بينهما مع أمثلة عملية.</p>
+            <div class="highlight">
+                <p><strong>ملخص سريع:</strong> HTML هي العمود الفقري لبناء صفحات الويب وتتميز بمرونة في القواعد، بينما XHTML هي إعادة صياغة لـ HTML وفقًا لقواعد XML الأكثر صرامة.</p>
+            </div>
+        </section>
+        
+        <section class="comparison-section">
+            <h2>جدول المقارنة</h2>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th width="25%">الخاصية</th>
+                        <th width="37.5%" class="html-col">HTML</th>
+                        <th width="37.5%">XHTML</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>الأسس والمعايير</strong></td>
+                        <td class="html-col">يعتمد على معايير SGML</td>
+                        <td>يعتمد على معايير XML</td>
+                    </tr>
+                    <tr>
+                        <td><strong>المرونة في القواعد</strong></td>
+                        <td class="html-col">متساهلة (Loose). قد تعمل الصفحة مع وجود أخطاء</td>
+                        <td>صارمة جداً (Strict). أي خطأ يؤدي إلى توقف العرض</td>
+                    </tr>
+                    <tr>
+                        <td><strong>حساسية الأحرف</strong></td>
+                        <td class="html-col">غير حساسة لحالة الأحرف</td>
+                        <td>حساسة لحالة الأحرف. يجب أن تكون الوسوم بأحرف صغيرة</td>
+                    </tr>
+                    <tr>
+                        <td><strong>إغلاق الوسوم</strong></td>
+                        <td class="html-col">بعض الوسوم لا تحتاج إلى إغلاق</td>
+                        <td>يجب إغلاق جميع الوسوم بدون استثناء</td>
+                    </tr>
+                    <tr>
+                        <td><strong>ترتيب الخصائص</strong></td>
+                        <td class="html-col">لا يشترط ترتيباً معيناً</td>
+                        <td>يجب أن تكون الخصائص مرتبة ترتيباً أبجدياً</td>
+                    </tr>
+                    <tr>
+                        <td><strong>قيمة الخصائص</strong></td>
+                        <td class="html-col">يمكن كتابة القيمة بدون علامات اقتباس</td>
+                        <td>يجب أن تكون جميع القيم بين علامتي اقتباس</td>
+                    </tr>
+                    <tr>
+                        <td><strong>الوسوم المتداخلة</strong></td>
+                        <td class="html-col">يسمح ببعض الأخطاء في التداخل</td>
+                        <td>يجب أن تكون الوسوم متداخلة بشكل صحيح تماماً</td>
+                    </tr>
+                    <tr>
+                        <td><strong>خاصية name</strong></td>
+                        <td class="html-col">مستخدمة على نطاق واسع</td>
+                        <td>تم استبدالها بشكل كامل بخاصية id</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <section class="comparison-section">
+            <h2>أمثلة على الاختلافات</h2>
+            <div class="examples">
+                <div class="example-card">
+                    <div class="card-header html-header">HTML</div>
+                    <div class="card-content">
+                        <p>في HTML، القواعد أكثر مرونة:</p>
+                        <div class="code-block">
+&lt;!DOCTYPE html&gt;
+&lt;HTML&gt;
+&lt;head&gt;
+    &lt;title&gt;HTML Example&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;img src="image.jpg" alt="صورة"&gt;
+    &lt;br&gt;
+    &lt;p&gt;هذه فقرة
+&lt;/body&gt;
+&lt;/HTML&gt;
+                        </div>
+                        <p>لاحظ أن الكود أعلاه، رغم عدم اكتماله (الفقرة &lt;p&gt; لم تُغلق)، قد يعمل في متصفح حديث بسبب تساهل HTML.</p>
+                    </div>
+                </div>
+                
+                <div class="example-card">
+                    <div class="card-header xhtml-header">XHTML</div>
+                    <div class="card-content">
+                        <p>في XHTML، القواعد أكثر صرامة:</p>
+                        <div class="code-block">
+&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"&gt;
+&lt;html xmlns="http://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;title&gt;XHTML Example&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;img src="image.jpg" alt="صورة" /&gt;
+    &lt;br /&gt;
+    &lt;p&gt;هذه فقرة&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+                        </div>
+                        <p>في XHTML، أي خطأ بسيط مثل نسيان / في &lt;br /&gt; أو عدم إغلاق الوسم &lt;p&gt; سيتسبب في فشل الصفحة في العرض.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="comparison-section">
+            <h2>صور توضيحية</h2>
+            <div class="images-section">
+                <div class="image-card">
+                    <img src="https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="لغة HTML">
+                    <div class="caption">لغة HTML</div>
+                </div>
+                <div class="image-card">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="لغة XHTML">
+                    <div class="caption">لغة XHTML</div>
+                </div>
+                <div class="image-card">
+                    <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="تطوير الويب">
+                    <div class="caption">تطوير الويب</div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="conclusion">
+            <h2>الخلاصة</h2>
+            <p>مع ظهور <strong>HTML5</strong>، أصبحت المقارنة مختلفة بعض الشيء. جمعت HTML5 بين أفضل ما في العالمين:</p>
+            <ul style="padding-right: 20px; margin-top: 15px;">
+                <li style="margin-bottom: 10px;"><strong>تساهل HTML:</strong> تحافظ HTML5 على المرونة وسهولة الكتابة لـ HTML.</li>
+                <li style="margin-bottom: 10px;"><strong>صرامة XHTML (كخيار):</strong> يمكنك كتابة كود HTML5 باستخدام قواعد XHTML الصارمة إذا أردت.</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>الخلاصة النهائية:</strong> HTML5 (بنمط HTML المتساهل) هو المعيار السائد والمستخدم في جميع مواقع الويب الحديثة تقريباً. معرفة الفروق بين HTML و XHTML مهمة لفهم تطور لغة الويب ولماذا نكتب الكود بالطريقة التي نكتبها اليوم في HTML5.</p>
+        </section>
+        
+        <footer>
+            <p>تم إنشاء هذه الصفحة كجزء من النشاط التعليمي &copy; 2023</p>
+        </footer>
+    </div>
+</body>
+</html>
